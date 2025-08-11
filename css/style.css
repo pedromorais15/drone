@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Variáveis */
+:root {
+    --cor-fundo: #000;
+    --cor-texto: #FFF;
+    --cta: #14AE5C;
+    --cta-hover: #02542d;
+    --font-principal: 'Roboto', sans-serif;
+}
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+a {
+    color: inherit;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--font-principal);
+}
+
+/* header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+    .logo {
+        font-size: xx-large;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+}
+
+button {
+    background-color: var(--cta);
+    color: var(--cor-texto);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &:hover {
+        background-color: var(--cta-hover);
+    }
+}
+
+/* Sections */
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 2em;
+    height: 432px;
+    width: auto;
+    background-color: var(--cor-fundo);
+    gap: 20px;
+
+    &.hero {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2)), url('../img/Imagem\ 1.png');
+        background-position: center;
+        background-size: cover;
+        
+
+        .title-hero {
+            font-size: 68px;
+        }
+    
+
+        .subtitle-hero{
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    }
+
+.cards {
+    width: 32%;
+    height: 48%;
+    padding: 2em 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: self-start;
+    border: #FFF 1px solid;
+}
+    }
+
+.conteiner{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 2em;
+    height: 532px;
+    width: auto;
+    background-color: var(--cor-fundo);
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.h3{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+
+
+}
+.recomenda{
+    width: 40%;
+    height: 48%;
+    padding: 2em 2em;
+    display: flex;
+    flex-direction: column;
+}
+.carlos{
+     width: 17%;
+    height: 46%;
+    border: #FFF solid;
+    border-radius: 100%;
+    background-image: url(../img/Imagem\ 4.jpg);
+}
+.conteiner_recomenda{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 2em;
+    height: 532px;
+    width: auto;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    background-image: url(../img/Imagem\ 3.jpg);
+    
+}
+.avaliacao{
+    width: 40%;
+    height: 48%;
+    padding: 2em 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 25px;
+}
+
+
+.agendamento {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    padding: 40px 32px;
+    border-radius: 8px;
+    margin: 40px auto;
+    gap: 40px;
+    max-width: 1100px;
+    width: 100%;
+    min-height: 380px;
+    box-sizing: border-box;
+}
+
+.agendamento-info {
+  flex: 1 1 50%;
+  max-width: 48%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.agendamento-info h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.agendamento-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.agendamento-info p {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+.agendamento-form {
+  flex: 1 1 50%;
+  max-width: 48%;
+  background: #fff;
+  color: #222;
+  border-radius: 8px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+  box-shadow: 0 2px 8px rgba(9, 9, 9, 0.08);
+  gap: 12px;
+
+
+}
+
+.agendamento-form label {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.agendamento-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.agendamento-form button {
+  background: #14AE5C;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.agendamento-form button:hover {
+  background: #02542d;
+}
+
+@media (max-width: 900px) {
+  .agendamento {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    max-width: 98vw;
+  }
+  .agendamento-info,
+  .agendamento-form {
+    max-width: 100%;
+    min-width: unset;
+  }
+}
+
+
+/* Video */
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+    &.hero2 {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2)), url(../img/Imagem\ 3.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+
+
+
